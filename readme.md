@@ -49,6 +49,14 @@ The firmware has not been tested on assembled hardware yet. I will test the keys
 
 Use manufacturing_final.zip for PCB manufacturing. It contains the updated Gerber and drill files exported from Macropad_Checked.kicad_pcb. The other Gerber files and manufacturing ZIP are older versions.
 
+Complete 3D Assembly
+
+![Complete 3D assembly](Macropad_Assembled_Case.png)
+
+This shows the complete enclosure, PCB, three switches, and rotary encoder assembled together.
+
+Final 3D assembly file: [Macropad_Assembly_Final.step](Macropad_Assembly_Final.step)
+
 
 Made by Shreiyaan P Shah.
 
